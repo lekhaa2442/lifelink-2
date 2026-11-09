@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090d18">
+    <meta name="description" content="LifeLink 2.0 provides general bystander guidance and helps you prepare an emergency snapshot.">
+    <title>LifeLink 2.0 — Bystander emergency support</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="LifeLink home">
+        <span class="brand-mark" aria-hidden="true">L</span>
+        <span>LifeLink<span class="brand-version"> 2.0</span></span>
+      </a>
+      <a class="top-emergency" href="tel:112"><span class="status-dot"></span> Emergency <strong>112</strong></a>
+    </header>
+
+    <main>
+      <div class="app-screen home-screen" data-screen="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> BYSTANDER ASSISTANCE · INDIA</div>
+          <h1>In a crisis,<br>start with <span>one step.</span></h1>
+          <p class="hero-description">Stay calm. Get clear guidance. Help someone safely, one moment at a time.</p>
+          <div class="hero-actions">
+            <a class="primary-button" id="start-manual" href="?view=assessment"><span class="button-icon" aria-hidden="true">✳</span> Start Emergency Assessment <span class="button-arrow" aria-hidden="true">↓</span></a>
+            <button class="secondary-button voice-launch" id="start-voice" type="button"><span aria-hidden="true">◉</span> Talk to AI Voice Assistant</button>
+            <a class="call-button hero-call" href="tel:112">Call 112</a>
+          </div>
+          <p class="availability-note"><span class="pulse-dot"></span> No account needed · Manual assessment works without microphone access</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+          <div class="pulse-core"><span class="cross-horizontal"></span><span class="cross-vertical"></span></div>
+          <div class="orbit-label label-top">CALM, CLEAR STEPS</div><div class="orbit-label label-bottom">HELP STARTS HERE</div>
+          <div class="orbit-point point-one"></div><div class="orbit-point point-two"></div>
+        </div>
+      </section>
+
+      <section class="quick-links" aria-label="Emergency resources">
+        <div class="section-heading">
+          <div><p class="section-kicker">READY WHEN YOU NEED IT</p><h2>Helpful, right now.</h2></div>
+          <span class="section-caption">Choose a resource</span>
+        </div>
+        <div class="resource-grid">
+          <button class="resource-card" type="button" data-view-target="first-aid">
+            <span class="card-icon blue-icon" aria-hidden="true">＋</span>
+            <span class="card-content"><strong>First Aid Guidance</strong><span>Safety-first reminders while emergency help is on the way.</span></span>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </button>
+          <button class="resource-card" type="button" data-view-target="help">
+            <span class="card-icon green-icon" aria-hidden="true">⌖</span>
+            <span class="card-content"><strong>Get Help / Nearby Hospitals</strong><span>Open a real Google Maps search and directions. No hospital listings are fabricated.</span></span>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </button>
+          <button class="resource-card" type="button" data-view-target="contacts">
+            <span class="card-icon purple-icon" aria-hidden="true">☎</span>
+            <span class="card-content"><strong>Emergency Contacts</strong><span>India’s emergency response number is 112.</span></span>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </button>
+          <button class="resource-card" type="button" data-view-target="safety">
+            <span class="card-icon coral-icon" aria-hidden="true">◈</span>
+            <span class="card-content"><strong>Golden Rules for Bystanders</strong><span>Protect yourself and keep clear of hazards.</span></span>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </button>
+        </div>
+      </section>
+      </div>
+
+      <section class="app-screen" data-screen="assessment" hidden>
+      <section class="assessment-card-panel" id="manual-assessment">
+        <button class="text-button back-home" type="button" data-return-home>← Back to home</button>
+        <div class="section-heading">
+          <div><p class="section-kicker">MAIN ASSESSMENT</p><h2>Emergency Assessment</h2></div>
+          <span class="section-caption">Answer what you can. “Not sure” is okay.</span>
+        </div>
+        <form id="manual-form">
+          <div class="form-grid">
+            <fieldset class="answer-fieldset" data-answer-group="sceneSafety">
+              <legend>1. Is the area safe to approach? Is there any danger nearby?</legend>
+              <div class="manual-answer-options">
+                <button class="manual-answer" type="button" data-value="yes" aria-pressed="false">Yes</button>
+                <button class="manual-answer" type="button" data-value="no" aria-pressed="false">No</button>
+                <button class="manual-answer" type="button" data-value="unsure" aria-pressed="false">I’m not sure</button>
+              </div>
+              <input type="hidden" name="sceneSafety">
+            </fieldset>
+            <fieldset class="answer-fieldset" data-answer-group="consciousness">
+              <legend>2. Is the person conscious and responding?</legend>
+              <div class="manual-answer-options">
+                <button class="manual-answer" type="button" data-value="yes" aria-pressed="false">Yes</button>
+                <button class="manual-answer" type="button" data-value="no" aria-pressed="false">No</button>
+                <button class="manual-answer" type="button" data-value="unsure" aria-pressed="false">I’m not sure</button>
+              </div>
+              <input type="hidden" name="consciousness">
+            </fieldset>
+            <fieldset class="answer-fieldset" data-answer-group="breathing">
+              <legend>3. Is the person breathing normally?</legend>
+              <div class="manual-answer-options">
+                <button class="manual-answer" type="button" data-value="yes" aria-pressed="false">Yes</button>
+                <button class="manual-answer" type="button" data-value="no" aria-pressed="false">No</button>
+                <button class="manual-answer" type="button" data-value="unsure" aria-pressed="false">I’m not sure</button>
+              </div>
+              <input type="hidden" name="breathing">
+            </fieldset>
+            <label class="form-field"><span>4. What caused the sudden collapse?</span>
+              <select name="cause" id="cause-select" required>
+                <option value="">Choose an answer</option>
+                <option value="suddenCollapse">Sudden collapse</option>
+                <option value="roadAccident">Road accident</option>
+                <option value="fallInjury">Fall or injury</option>
+                <option value="difficultyBreathing">Difficulty breathing</option>
+                <option value="seizure">Seizure-like episode</option>
+                <option value="chestPain">Chest pain</option>
+                <option value="other">Other</option>
+                <option value="unsure">I’m not sure</option>
+              </select>
+            </label>
+            <fieldset class="answer-fieldset" data-answer-group="bleeding">
+              <legend>5. Is there severe bleeding?</legend>
+              <div class="manual-answer-options">
+                <button class="manual-answer" type="button" data-value="yes" aria-pressed="false">Yes</button>
+                <button class="manual-answer" type="button" data-value="no" aria-pressed="false">No</button>
+                <button class="manual-answer" type="button" data-value="unsure" aria-pressed="false">I’m not sure</button>
+              </div>
+              <input type="hidden" name="bleeding">
+            </fieldset>
+          </div>
+          <div id="manual-follow-up" class="follow-up-grid" aria-live="polite"></div>
+          <p class="form-error" id="form-error" role="alert"></p>
+          <div class="assessment-actions">
+            <button class="primary-button submit-button" type="submit">Submit Assessment / Create Emergency Snapshot <span aria-hidden="true">↗</span></button>
+            <button class="text-button" type="button" id="switch-to-voice">Talk to Voice Assistant instead</button>
+          </div>
+        </form>
+      </section>
+      </section>
+
+      <section class="app-screen" data-screen="voice" hidden>
+      <section class="assistant-panel" id="voice-assessment" aria-live="polite" hidden>
+        <button class="text-button back-home" type="button" data-return-home>← Back to home</button>
+        <div class="assistant-heading">
+          <div class="assistant-avatar" aria-hidden="true">◉</div>
+          <div><p class="section-kicker">OPTIONAL VOICE MODE</p><h2>Talk through the same assessment.</h2></div>
+          <button class="close-button" id="close-voice" type="button" aria-label="Close voice assistant">×</button>
+        </div>
+        <p class="assistant-question" id="voice-question"></p>
+        <p class="assistant-feedback" id="voice-feedback" role="status"></p>
+        <div class="assistant-controls">
+          <button class="listen-button" id="listen-button" type="button"><span aria-hidden="true">●</span> Tap to speak</button>
+          <button class="text-button" id="repeat-button" type="button">Repeat question</button>
+        </div>
+        <div class="answer-options" id="voice-options"></div>
+        <button class="text-button switch-assessment" type="button" id="switch-to-manual">Use manual assessment instead</button>
+        <p class="assistant-disclaimer">Voice uses your browser’s speech features and guided rules; it is not an AI medical diagnosis. You can answer with buttons instead.</p>
+      </section>
+      </section>
+
+      <section class="app-screen" data-screen="report" hidden>
+      <section class="report-panel" id="report" hidden aria-labelledby="report-title">
+        <div class="section-heading">
+          <div><p class="section-kicker">ASSESSMENT COMPLETE</p><h2 id="report-title">Emergency Snapshot &amp; Summary</h2></div>
+        </div>
+        <section class="report-section">
+          <h3 class="report-subheading">Emergency Summary</h3>
+          <p class="report-timestamp">Timestamp: <time id="report-timestamp"></time></p>
+          <dl class="snapshot-list" id="snapshot-list"></dl>
+        </section>
+        <section class="report-section guidance-section">
+          <h3 class="report-subheading">What You Can Do Now</h3>
+          <ol class="recommendations" id="guidance-do-now"></ol>
+        </section>
+        <section class="report-section guidance-section">
+          <h3 class="report-subheading">What to Avoid</h3>
+          <ol class="recommendations" id="guidance-avoid"></ol>
+        </section>
+        <section class="report-section guidance-section">
+          <h3 class="report-subheading">What to Monitor</h3>
+          <ol class="recommendations" id="guidance-monitor"></ol>
+        </section>
+        <section class="report-section guidance-section emergency-help-section">
+          <h3 class="report-subheading">Emergency Help</h3>
+          <ol class="recommendations" id="guidance-emergency"></ol>
+          <a class="call-button report-call-button" href="tel:112">Call 112 <span aria-hidden="true">↗</span></a>
+        </section>
+        <div class="snapshot-navigation-actions">
+          <button class="secondary-button" id="return-home-from-report" type="button">Return to Home</button>
+          <button class="primary-button" id="seek-help-from-report" type="button">Seek Help</button>
+        </div>
+        <p class="report-caution">LifeLink provides general bystander guidance, not a diagnosis. This content has not been medically reviewed; a qualified first-aid professional must review it before real-world deployment. Actual emergency dispatcher instructions take priority.</p>
+      </section>
+      </section>
+
+      <section class="app-screen feature-screen help-panel" data-screen="help" id="help" hidden>
+        <button class="text-button back-home" id="help-back" type="button">← Back to Home</button>
+        <div class="guidance-title"><span class="card-icon green-icon" aria-hidden="true">⌖</span><div><p class="section-kicker">GET HELP</p><h2>Seek Nearby Help</h2></div></div>
+        <p class="help-description">Use your current location or enter an area to search hospitals in Google Maps. Maps may show hospital details and phone numbers when available; LifeLink does not provide verified listings.</p>
+        <div class="help-controls">
+          <label class="sr-only" for="area-input">Area or address for hospital search</label>
+          <input id="area-input" type="text" placeholder="Enter an area or address (optional)" autocomplete="street-address">
+          <button class="secondary-button" id="get-location" type="button">Use My Location</button>
+          <button class="secondary-button" id="refresh-location" type="button">Refresh My Location</button>
+          <button class="primary-button" id="hospital-search" type="button">Seek Help</button>
+          <button class="text-button" id="share-location" type="button">Share my location</button>
+        </div>
+        <p class="location-status" id="location-status" role="status" aria-live="polite">Location is not accessed unless you request it. Enter an area or choose Use My Location.</p>
+        <div class="map-links" id="map-links" hidden>
+          <a class="secondary-button" id="maps-search" target="_blank" rel="noopener noreferrer">Open hospital search in Google Maps ↗</a>
+          <a class="secondary-button" id="maps-directions" target="_blank" rel="noopener noreferrer">Directions in Google Maps ↗</a>
+        </div>
+        <div class="report-actions seek-help-report-actions">
+          <button class="secondary-button" id="copy-report" type="button">Copy Report</button>
+          <button class="secondary-button" id="share-report" type="button">Share Report</button>
+        </div>
+        <p class="location-status" id="help-action-status" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="app-screen feature-screen" data-screen="first-aid" hidden>
+        <button class="text-button back-home" type="button" data-return-home>← Back to home</button>
+        <article class="guidance-card" id="first-aid">
+          <div class="guidance-title"><span class="card-icon blue-icon" aria-hidden="true">＋</span><div><p class="section-kicker">WHILE YOU WAIT</p><h2>First Aid Guidance</h2></div></div>
+          <ul class="guidance-list">
+            <li><span>01</span><p><strong>Responsive:</strong> Stay nearby if safe, reassure them, let them rest comfortably, and watch for changes in responsiveness or breathing. Do not give food, drink, or medicine unless an emergency professional directs you.</p></li>
+            <li><span>02</span><p><strong>Unresponsive but breathing normally:</strong> Call <a href="tel:112">112</a> and use speakerphone. Keep watching their breathing. If injury is possible, avoid moving them and ask the dispatcher for guidance; otherwise, follow their advice on placing the person on their side.</p></li>
+            <li><span>03</span><p><strong>Unresponsive and not breathing normally:</strong> Call <a href="tel:112">112</a> now on speakerphone. Follow the dispatcher’s CPR guidance; ask someone to bring an AED if available and follow its prompts.</p></li>
+            <li><span>04</span><p><strong>Severe bleeding:</strong> If safe, press firmly and continuously on the wound with a clean cloth or dressing. If blood comes through, keep pressure on and add another cloth on top.</p></li>
+            <li><span>05</span><p><strong>Seizure-like episode:</strong> Move nearby hazards away if safe and protect the head. Do not restrain the person or put anything in their mouth; note how long it lasts.</p></li>
+            <li><span>06</span><p><strong>Possible road or other injury:</strong> Avoid moving the person unless staying there is immediately dangerous. Keep yourself away from traffic and other hazards.</p></li>
+          </ul>
+          <p class="small-note">General bystander information only; this content has not been medically reviewed. Actual emergency dispatcher instructions take priority. Not a diagnosis or replacement for trained care.</p>
+        </article>
+      </section>
+
+      <section class="app-screen feature-screen" data-screen="safety" hidden>
+        <button class="text-button back-home" type="button" data-return-home>← Back to home</button>
+        <article class="guidance-card safety-card" id="safety">
+          <div class="guidance-title"><span class="card-icon coral-icon" aria-hidden="true">◈</span><div><p class="section-kicker">LOOK AFTER YOURSELF</p><h2>Golden Rules for Bystanders</h2></div></div>
+          <ul class="safety-list">
+            <li><span class="check" aria-hidden="true">✓</span> Keep clear of traffic, fire, electricity, and other hazards.</li>
+            <li><span class="check" aria-hidden="true">✓</span> Ask someone nearby to call 112 or guide responders in.</li>
+            <li><span class="check" aria-hidden="true">✓</span> Don’t put yourself or others at risk to help.</li>
+            <li><span class="check" aria-hidden="true">✓</span> Do not move an injured person unless there is immediate danger.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="app-screen feature-screen" data-screen="contacts" hidden>
+        <button class="text-button back-home" type="button" data-return-home>← Back to home</button>
+        <div class="emergency-strip" id="contacts">
+          <div class="strip-icon" aria-hidden="true">☎</div>
+          <div><p class="section-kicker">INDIA · EMERGENCY RESPONSE</p><h2>Need urgent help?</h2><p>Call 112. Give the operator your location, what happened, and any immediate hazards.</p></div>
+          <a class="call-button" href="tel:112">Call 112 <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="app-screen feature-screen more-screen" data-screen="more" hidden>
+        <div class="section-heading">
+          <div><p class="section-kicker">LIFELINK RESOURCES</p><h2>More support</h2></div>
+          <span class="section-caption">Choose a resource</span>
+        </div>
+        <div class="more-links">
+          <button class="resource-card" type="button" data-view-target="first-aid">
+            <span class="card-icon blue-icon" aria-hidden="true">＋</span>
+            <span class="card-content"><strong>First Aid Guidance</strong><span>Safety-first reminders while emergency help is on the way.</span></span>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </button>
+          <button class="resource-card" type="button" data-view-target="contacts">
+            <span class="card-icon purple-icon" aria-hidden="true">☎</span>
+            <span class="card-content"><strong>Emergency Contacts</strong><span>India’s emergency response number is 112.</span></span>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </button>
+          <button class="resource-card" type="button" data-view-target="safety">
+            <span class="card-icon coral-icon" aria-hidden="true">◈</span>
+            <span class="card-content"><strong>Golden Rules for Bystanders</strong><span>Protect yourself and keep clear of hazards.</span></span>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <button class="bottom-nav-item" type="button" data-view-target="home" aria-current="page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>
+        <span>Home</span>
+      </button>
+      <button class="bottom-nav-item" type="button" data-view-target="assessment">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18"/><path d="M5 5h14v14H5z"/></svg>
+        <span>Emergency Assistance</span>
+      </button>
+      <button class="bottom-nav-item" type="button" data-view-target="help">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        <span>Nearby Help</span>
+      </button>
+      <button class="bottom-nav-item" type="button" data-view-target="more">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg>
+        <span>More</span>
+      </button>
+    </nav>
+
+    <footer class="footer" hidden>
+      <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">L</span><span>LifeLink<span class="brand-version"> 2.0</span></span></a>
+      <p>LifeLink offers general bystander guidance only. It is not a substitute for emergency services or professional medical advice.</p>
+      <span class="footer-country">MADE FOR INDIA <span aria-hidden="true">·</span> CALL 112</span>
+    </footer>
+  </body>
+</html>
