@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090d18">
+    <meta name="description" content="LifeLink 2.0 provides general bystander guidance and helps you prepare an emergency snapshot.">
+    <title>LifeLink 2.0 — Bystander emergency support</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+:root{color-scheme:dark;--background:#090d18;--surface:#111827;--coral:#ff6b63;--border:rgba(167,182,212,.18);--text:#f3f5fa;--muted:#9aa6ba}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% 4%,#18243b,transparent 34rem),var(--background);color:var(--text);font:15px 'DM Sans',sans-serif}a{color:inherit}button,input,select{font:inherit}button{cursor:pointer} [hidden]{display:none!important}.topbar,main,.footer{width:min(1120px,calc(100% - 36px));margin:auto}.topbar{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border)}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800}.brand-mark,.assistant-avatar,.card-icon{display:grid;place-items:center;background:var(--coral);color:#171923;border-radius:10px;width:38px;height:38px;flex-shrink:0}.brand-version,.section-caption,.assistant-feedback,.small-note,.report-caution,.assistant-disclaimer,.availability-note,.location-status{color:var(--muted)}.top-emergency{color:var(--coral);text-decoration:none}main{padding:24px 0 110px}.hero{padding:40px 0;position:relative}.hero-copy{position:relative;z-index:1}h1,h2{font-family:Manrope,sans-serif}h1{font-size:clamp(38px,6vw,64px);line-height:1.1;margin:18px 0}h1 span,.section-kicker{color:var(--coral)}.section-kicker,.eyebrow{font-size:11px;letter-spacing:1.4px;font-weight:700}.hero-description{color:var(--muted)}.hero-actions,.assistant-controls,.answer-options,.help-controls,.report-actions,.snapshot-navigation-actions,.manual-answer-options,.assessment-actions,.map-links{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.primary-button,.secondary-button,.call-button,.answer-option,.manual-answer,.listen-button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 15px;border-radius:9px;border:1px solid var(--border);background:#172235;color:var(--text);text-decoration:none;font-weight:700}.primary-button,.call-button{background:var(--coral);color:#171923}.text-button,.close-button{background:none;border:0;color:var(--muted);text-decoration:underline;padding:10px}.resource-grid,.more-links,.form-grid,.follow-up-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.resource-card,.assistant-panel,.assessment-card-panel,.report-panel,.guidance-card,.help-panel,.emergency-strip{background:linear-gradient(135deg,#151e2f,#111827);border:1px solid var(--border);border-radius:13px;padding:22px;color:inherit}.resource-card{display:flex;text-align:left;gap:12px}.card-content{display:grid;gap:6px}.card-content span{color:var(--muted);font-size:13px}.card-arrow{margin-left:auto}.section-heading,.assistant-heading,.guidance-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}.assistant-heading>div:nth-child(2){flex:1}.assistant-question{font:700 clamp(22px,4vw,32px)/1.45 Manrope,sans-serif}.assistant-disclaimer,.report-caution{border-top:1px solid var(--border);padding-top:14px;font-size:12px}.answer-fieldset{border:0;padding:0;margin:0;min-width:0}.answer-fieldset legend{margin-bottom:10px}.manual-answer.is-selected{border-color:var(--coral);color:var(--coral)}input,select{background:#0c1321;color:var(--text);border:1px solid var(--border);border-radius:8px;padding:12px;max-width:100%}.form-field{display:grid;gap:10px}.form-error{color:var(--coral)}.snapshot-list{display:grid;grid-template-columns:1fr 1fr}.snapshot-list dt,.snapshot-list dd{margin:0;padding:10px;border-bottom:1px solid var(--border)}.report-section{margin:20px 0}.guidance-list,.safety-list,.recommendations{line-height:1.7}.bottom-nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:#090d18;border-top:1px solid var(--border);padding:10px 8px calc(10px + env(safe-area-inset-bottom));z-index:20}.bottom-nav-item{flex:1;display:grid;justify-items:center;gap:5px;background:none;border:0;color:var(--muted);font-size:11px}.bottom-nav-item[aria-current=page]{color:var(--coral)}.bottom-nav-item svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}.hero-art{display:none}.footer{display:none}.voice-details-input{flex:1;min-width:150px}button:focus-visible,a:focus-visible{outline:2px solid var(--coral);outline-offset:3px}@media(max-width:650px){.resource-grid,.more-links,.form-grid,.follow-up-grid{grid-template-columns:1fr}.assistant-panel,.assessment-card-panel,.report-panel,.help-panel{padding:16px}.section-caption{display:none}}
+.training-tools{margin-top:20px;padding:16px;border:1px solid #344057;border-radius:12px;color:#c0c8d6;font-size:13px}.training-tools button,.training-tools select{margin:6px;padding:10px}.training-tools select{background:#111827;color:white}.training-tools p{line-height:1.6}
+
+</style>
+    
+    
+    
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="LifeLink home">
+        <span class="brand-mark" aria-hidden="true">L</span>
+        <span>LifeLink<span class="brand-version"> 2.0</span></span>
+      </a>
+      <a class="top-emergency" href="tel:112"><span class="status-dot"></span> Emergency <strong>112</strong></a>
+    </header>
+
+    <main>
+      <div class="app-screen home-screen" data-screen="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> BYSTANDER ASSISTANCE · INDIA</div>
+          <h1>In a crisis,<br>start with <span>one step.</span></h1>
+          <p class="hero-description">Stay calm. Get clear guidance. Help someone safely, one moment at a time.</p>
+          <div class="hero-actions">
+            <a class="primary-button" id="start-manual" href="?view=assessment"><span class="button-icon" aria-hidden="true">✳</span> Start Emergency Assessment <span class="button-arrow" aria-hidden="true">↓</span></a>
+            <button class="secondary-button voice-launch" id="start-voice" type="button"><span aria-hidden="true">◉</span> Try Voice Assistant (Simulation)</button>
+            <a class="call-button hero-call" href="tel:112">Call 112</a>
+          </div>
+          <p class="availability-note"><span class="pulse-dot"></span> No account needed · Manual assessment works without microphone access</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+          <div class="pulse-core"><span class="cross-horizontal"></span><span class="cross-vertical"></span></div>
+          <div class="orbit-label label-top">CALM, CLEAR STEPS</div><div class="orbit-label label-bottom">HELP STARTS HERE</div>
+          <div class="orbit-point point-one"></div><div class="orbit-point point-two"></div>
+        </div>
+      </section>
+
+      <section class="quick-links" aria-label="Emergency resources">
+        <div class="section-heading">
+          <div><p class="section-kicker">READY WHEN YOU NEED IT</p><h2>Helpful, right now.</h2></div>
+          <span class="section-caption">Choose a resource</span>
+        </div>
+        <div class="resource-grid">
+          <button class="resource-card" type="button" data-view-target="first-aid">
+            <span class="card-icon blue-icon" aria-hidden="true">＋</span>
+            <span class="card-content"><strong>First Aid Guidance</strong><span>Safety-first reminders while emergency help is on the way.</span></span>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </button>
+          <button class="resource-card" type="button" data-view-target="help">
+            <span class="card-icon green-icon" aria-hidden="true">⌖</span>
+            <span class="card-content"><strong>Get Help / Nearby Hospitals</strong><span>Open a real Google Maps search and directions. No hospital listings are fabricated.</span></span>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </button>
+          <button class="resource-card" type="button" data-view-target="contacts">
+            <span class="card-icon purple-icon" aria-hidden="true">☎</span>
+            <span class="card-content"><strong>Emergency Contacts</strong><span>India’s emergency response number is 112.</span></span>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </button>
+          <button class="resource-card" type="button" data-view-target="safety">
+            <span class="card-icon coral-icon" aria-hidden="true">◈</span>
+            <span class="card-content"><strong>Golden Rules for Bystanders</strong><span>Protect yourself and keep clear of hazards.</span></span>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </button>
+        </div>
+      </section>
+      </div>
+
+      <section class="app-screen" data-screen="assessment" hidden>
+      <section class="assessment-card-panel" id="manual-assessment">
+        <button class="text-button back-home" type="button" data-return-home>← Back to home</button>
+        <div class="section-heading">
+          <div><p class="section-kicker">MAIN ASSESSMENT</p><h2>Emergency Assessment</h2></div>
+          <span class="section-caption">Answer what you can. “Not sure” is okay.</span>
+        </div>
+        <form id="manual-form">
+          <div class="form-grid">
+            <fieldset class="answer-fieldset" data-answer-group="sceneSafety">
+              <legend>1. Is the area safe to approach? Is there any danger nearby?</legend>
+              <div class="manual-answer-options">
+                <button class="manual-answer" type="button" data-value="yes" aria-pressed="false">Yes</button>
+                <button class="manual-answer" type="button" data-value="no" aria-pressed="false">No</button>
+                <button class="manual-answer" type="button" data-value="unsure" aria-pressed="false">I’m not sure</button>
+              </div>
+              <input type="hidden" name="sceneSafety">
+            </fieldset>
+            <fieldset class="answer-fieldset" data-answer-group="consciousness">
+              <legend>2. Is the person conscious and responding?</legend>
+              <div class="manual-answer-options">
+                <button class="manual-answer" type="button" data-value="yes" aria-pressed="false">Yes</button>
+                <button class="manual-answer" type="button" data-value="no" aria-pressed="false">No</button>
+                <button class="manual-answer" type="button" data-value="unsure" aria-pressed="false">I’m not sure</button>
+              </div>
+              <input type="hidden" name="consciousness">
+            </fieldset>
+            <fieldset class="answer-fieldset" data-answer-group="breathing">
+              <legend>3. Is the person breathing normally?</legend>
+              <div class="manual-answer-options">
+                <button class="manual-answer" type="button" data-value="yes" aria-pressed="false">Yes</button>
+                <button class="manual-answer" type="button" data-value="no" aria-pressed="false">No</button>
+                <button class="manual-answer" type="button" data-value="unsure" aria-pressed="false">I’m not sure</button>
+              </div>
+              <input type="hidden" name="breathing">
+            </fieldset>
+            <label class="form-field"><span>4. What caused the sudden collapse?</span>
+              <select name="cause" id="cause-select" required>
+                <option value="">Choose an answer</option>
+                <option value="suddenCollapse">Sudden collapse</option>
+                <option value="roadAccident">Road accident</option>
+                <option value="fallInjury">Fall or injury</option>
+                <option value="difficultyBreathing">Difficulty breathing</option>
+                <option value="seizure">Seizure-like episode</option>
+                <option value="chestPain">Chest pain</option>
+                <option value="other">Other</option>
+                <option value="unsure">I’m not sure</option>
+              </select>
+            </label>
+            <fieldset class="answer-fieldset" data-answer-group="bleeding">
+              <legend>5. Is there severe bleeding?</legend>
+              <div class="manual-answer-options">
+                <button class="manual-answer" type="button" data-value="yes" aria-pressed="false">Yes</button>
+                <button class="manual-answer" type="button" data-value="no" aria-pressed="false">No</button>
+                <button class="manual-answer" type="button" data-value="unsure" aria-pressed="false">I’m not sure</button>
+              </div>
+              <input type="hidden" name="bleeding">
+            </fieldset>
+          </div>
+          <div id="manual-follow-up" class="follow-up-grid" aria-live="polite"></div>
+          <p class="form-error" id="form-error" role="alert"></p>
+          <div class="assessment-actions">
+            <button class="primary-button submit-button" type="submit">Submit Assessment / Create Emergency Snapshot <span aria-hidden="true">↗</span></button>
+            <button class="text-button" type="button" id="switch-to-voice">Talk to Voice Assistant instead</button>
+          </div>
+        </form>
+      </section>
+      </section>
+
+      <section class="app-screen" data-screen="voice" hidden>
+      <section class="assistant-panel" id="voice-assessment" aria-live="polite" hidden>
+        <button class="text-button back-home" type="button" data-return-home>← Back to home</button>
+        <div class="assistant-heading">
+          <div class="assistant-avatar" aria-hidden="true">◉</div>
+          <div><p class="section-kicker">EXHIBITION SIMULATION</p><h2>Interactive emergency practice</h2></div>
+          <button class="close-button" id="close-voice" type="button" aria-label="Close voice assistant">×</button>
+        </div>
+        <p class="assistant-question" id="voice-question"></p>
+        <p class="assistant-feedback" id="voice-feedback" role="status"></p>
+        <div class="assistant-controls">
+          <button class="listen-button" id="listen-button" type="button"><span aria-hidden="true">●</span> Tap to speak</button>
+          <button class="text-button" id="repeat-button" type="button">Repeat question</button>
+        </div>
+        <div class="answer-options" id="voice-options"></div>
+        <button class="text-button switch-assessment" type="button" id="switch-to-manual">Use manual assessment instead</button>
+        <p class="assistant-disclaimer">Training prototype only. Not medically reviewed. Do not use in a real emergency. Call 112 and follow the dispatcher. Voice uses device speech synthesis; AI interpretation is optional. Guidance is for adult training simulations only.</p>
+      </section>
+      </section>
+
+      <section class="app-screen" data-screen="report" hidden>
+      <section class="report-panel" id="report" hidden aria-labelledby="report-title">
+        <div class="section-heading">
+          <div><p class="section-kicker">ASSESSMENT COMPLETE</p><h2 id="report-title">Emergency Snapshot &amp; Summary</h2></div>
+        </div>
+        <section class="report-section">
+          <h3 class="report-subheading">Emergency Summary</h3>
+          <p class="report-timestamp">Timestamp: <time id="report-timestamp"></time></p>
+          <dl class="snapshot-list" id="snapshot-list"></dl>
+        </section>
+        <section class="report-section guidance-section">
+          <h3 class="report-subheading">What You Can Do Now</h3>
+          <ol class="recommendations" id="guidance-do-now"></ol>
+        </section>
+        <section class="report-section guidance-section">
+          <h3 class="report-subheading">What to Avoid</h3>
+          <ol class="recommendations" id="guidance-avoid"></ol>
+        </section>
+        <section class="report-section guidance-section">
+          <h3 class="report-subheading">What to Monitor</h3>
+          <ol class="recommendations" id="guidance-monitor"></ol>
+        </section>
+        <section class="report-section guidance-section emergency-help-section">
+          <h3 class="report-subheading">Emergency Help</h3>
+          <ol class="recommendations" id="guidance-emergency"></ol>
+          <a class="call-button report-call-button" href="tel:112">Call 112 <span aria-hidden="true">↗</span></a>
+        </section>
+        <div class="snapshot-navigation-actions">
+          <button class="secondary-button" id="return-home-from-report" type="button">Return to Home</button>
+          <button class="primary-button" id="seek-help-from-report" type="button">Seek Help</button>
+        </div>
+        <p class="report-caution">LifeLink provides general bystander guidance, not a diagnosis. This content has not been medically reviewed; a qualified first-aid professional must review it before real-world deployment. Actual emergency dispatcher instructions take priority.</p>
+      </section>
+      </section>
+
+      <section class="app-screen feature-screen help-panel" data-screen="help" id="help" hidden>
+        <button class="text-button back-home" id="help-back" type="button">← Back to Home</button>
+        <div class="guidance-title"><span class="card-icon green-icon" aria-hidden="true">⌖</span><div><p class="section-kicker">GET HELP</p><h2>Seek Nearby Help</h2></div></div>
+        <p class="help-description">Use your current location or enter an area to search hospitals in Google Maps. Maps may show hospital details and phone numbers when available; LifeLink does not provide verified listings.</p>
+        <div class="help-controls">
+          <label class="sr-only" for="area-input">Area or address for hospital search</label>
+          <input id="area-input" type="text" placeholder="Enter an area or address (optional)" autocomplete="street-address">
+          <button class="secondary-button" id="get-location" type="button">Use My Location</button>
+          <button class="secondary-button" id="refresh-location" type="button">Refresh My Location</button>
+          <button class="primary-button" id="hospital-search" type="button">Seek Help</button>
+          <button class="text-button" id="share-location" type="button">Share my location</button>
+        </div>
+        <p class="location-status" id="location-status" role="status" aria-live="polite">Location is not accessed unless you request it. Enter an area or choose Use My Location.</p>
+        <div class="map-links" id="map-links" hidden>
+          <a class="secondary-button" id="maps-search" target="_blank" rel="noopener noreferrer">Open hospital search in Google Maps ↗</a>
+          <a class="secondary-button" id="maps-directions" target="_blank" rel="noopener noreferrer">Directions in Google Maps ↗</a>
+        </div>
+        <div id="directory-results" aria-live="polite"></div><button class="secondary-button" id="directory-search" type="button">Find nearby hospitals and published phone numbers</button><div class="report-actions seek-help-report-actions">
+          <button class="secondary-button" id="copy-report" type="button">Copy Report</button>
+          <button class="secondary-button" id="share-report" type="button">Share Report</button>
+        </div>
+        <p class="location-status" id="help-action-status" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="app-screen feature-screen" data-screen="first-aid" hidden>
+        <button class="text-button back-home" type="button" data-return-home>← Back to home</button>
+        <article class="guidance-card" id="first-aid">
+          <div class="guidance-title"><span class="card-icon blue-icon" aria-hidden="true">＋</span><div><p class="section-kicker">WHILE YOU WAIT</p><h2>First Aid Guidance</h2></div></div>
+          <ul class="guidance-list">
+            <li><span>01</span><p><strong>Responsive:</strong> Stay nearby if safe, reassure them, let them rest comfortably, and watch for changes in responsiveness or breathing. Do not give food, drink, or medicine unless an emergency professional directs you.</p></li>
+            <li><span>02</span><p><strong>Unresponsive but breathing normally:</strong> Call <a href="tel:112">112</a> and use speakerphone. Keep watching their breathing. If injury is possible, avoid moving them and ask the dispatcher for guidance; otherwise, follow their advice on placing the person on their side.</p></li>
+            <li><span>03</span><p><strong>Unresponsive and not breathing normally:</strong> Call <a href="tel:112">112</a> now on speakerphone. Follow the dispatcher’s CPR guidance; ask someone to bring an AED if available and follow its prompts.</p></li>
+            <li><span>04</span><p><strong>Severe bleeding:</strong> If safe, press firmly and continuously on the wound with a clean cloth or dressing. If blood comes through, keep pressure on and add another cloth on top.</p></li>
+            <li><span>05</span><p><strong>Seizure-like episode:</strong> Move nearby hazards away if safe and protect the head. Do not restrain the person or put anything in their mouth; note how long it lasts.</p></li>
+            <li><span>06</span><p><strong>Possible road or other injury:</strong> Avoid moving the person unless staying there is immediately dangerous. Keep yourself away from traffic and other hazards.</p></li>
+          </ul>
+          <p class="small-note">General bystander information only; this content has not been medically reviewed. Actual emergency dispatcher instructions take priority. Not a diagnosis or replacement for trained care.</p>
+        </article>
+      </section>
+
+      <section class="app-screen feature-screen" data-screen="safety" hidden>
+        <button class="text-button back-home" type="button" data-return-home>← Back to home</button>
+        <article class="guidance-card safety-card" id="safety">
+          <div class="guidance-title"><span class="card-icon coral-icon" aria-hidden="true">◈</span><div><p class="section-kicker">LOOK AFTER YOURSELF</p><h2>Golden Rules for Bystanders</h2></div></div>
+          <ul class="safety-list">
+            <li><span class="check" aria-hidden="true">✓</span> Keep clear of traffic, fire, electricity, and other hazards.</li>
+            <li><span class="check" aria-hidden="true">✓</span> Ask someone nearby to call 112 or guide responders in.</li>
+            <li><span class="check" aria-hidden="true">✓</span> Don’t put yourself or others at risk to help.</li>
+            <li><span class="check" aria-hidden="true">✓</span> Do not move an injured person unless there is immediate danger.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="app-screen feature-screen" data-screen="contacts" hidden>
+        <button class="text-button back-home" type="button" data-return-home>← Back to home</button>
+        <div class="emergency-strip" id="contacts">
+          <div class="strip-icon" aria-hidden="true">☎</div>
+          <div><p class="section-kicker">INDIA · EMERGENCY RESPONSE</p><h2>Need urgent help?</h2><p>Call 112. Give the operator your location, what happened, and any immediate hazards.</p></div>
+          <a class="call-button" href="tel:112">Call 112 <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="app-screen feature-screen more-screen" data-screen="more" hidden>
+        <div class="section-heading">
+          <div><p class="section-kicker">LIFELINK RESOURCES</p><h2>More support</h2></div>
+          <span class="section-caption">Choose a resource</span>
+        </div>
+        <div class="more-links">
+          <button class="resource-card" type="button" data-view-target="first-aid">
+            <span class="card-icon blue-icon" aria-hidden="true">＋</span>
+            <span class="card-content"><strong>First Aid Guidance</strong><span>Safety-first reminders while emergency help is on the way.</span></span>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </button>
+          <button class="resource-card" type="button" data-view-target="contacts">
+            <span class="card-icon purple-icon" aria-hidden="true">☎</span>
+            <span class="card-content"><strong>Emergency Contacts</strong><span>India’s emergency response number is 112.</span></span>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </button>
+          <button class="resource-card" type="button" data-view-target="safety">
+            <span class="card-icon coral-icon" aria-hidden="true">◈</span>
+            <span class="card-content"><strong>Golden Rules for Bystanders</strong><span>Protect yourself and keep clear of hazards.</span></span>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <button class="bottom-nav-item" type="button" data-view-target="home" aria-current="page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>
+        <span>Home</span>
+      </button>
+      <button class="bottom-nav-item" type="button" data-view-target="assessment">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18"/><path d="M5 5h14v14H5z"/></svg>
+        <span>Emergency Assistance</span>
+      </button>
+      <button class="bottom-nav-item" type="button" data-view-target="help">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        <span>Nearby Help</span>
+      </button>
+      <button class="bottom-nav-item" type="button" data-view-target="more">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg>
+        <span>More</span>
+      </button>
+    </nav>
+
+    <footer class="footer" hidden>
+      <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">L</span><span>LifeLink<span class="brand-version"> 2.0</span></span></a>
+      <p>LifeLink offers general bystander guidance only. It is not a substitute for emergency services or professional medical advice.</p>
+      <span class="footer-country">MADE FOR INDIA <span aria-hidden="true">·</span> CALL 112</span>
+    </footer>
+  <script>
+(()=>{const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];let report='',coords=null,view='home';const labels={yes:'Yes',no:'No',unsure:'Not sure',suddenCollapse:'Sudden collapse',roadAccident:'Road accident',fallInjury:'Fall or injury',difficultyBreathing:'Difficulty breathing',seizure:'Seizure',chestPain:'Chest pain',other:'Other'};function show(v,push=true){view=v;all('[data-screen]').forEach(e=>e.hidden=e.dataset.screen!==v);$('#voice-assessment').hidden=v!=='voice';$('#report').hidden=v!=='report';all('.bottom-nav-item').forEach(e=>{if(e.dataset.viewTarget===(['voice','report'].includes(v)?'assessment':v))e.setAttribute('aria-current','page');else e.removeAttribute('aria-current')});if(push){const u=new URL(location.href);u.searchParams.set('view',v);history.pushState({},'',u)}window.scrollTo(0,0)}const click=(id,fn)=>$(id)?.addEventListener('click',fn);all('[data-view-target]').forEach(e=>e.onclick=()=>show(e.dataset.viewTarget));all('[data-return-home]').forEach(e=>e.onclick=()=>show('home'));click('#start-manual',e=>{e.preventDefault();show('assessment')});click('#start-voice',()=>show('voice'));click('#switch-to-voice',()=>show('voice'));click('#switch-to-manual',()=>show('assessment'));click('#close-voice',()=>show('home'));click('#return-home-from-report',()=>show('home'));click('#seek-help-from-report',()=>show('help'));click('#help-back',()=>show(report?'report':'home'));all('.answer-fieldset').forEach(g=>g.querySelectorAll('button').forEach(b=>b.onclick=()=>{g.querySelector('input').value=b.dataset.value;g.querySelectorAll('button').forEach(x=>{x.classList.toggle('is-selected',x===b);x.setAttribute('aria-pressed',String(x===b))})}));const form=$('#manual-form');form.onsubmit=e=>{e.preventDefault();const a=Object.fromEntries(new FormData(form));if(['sceneSafety','consciousness','breathing','cause','bleeding'].some(k=>!a[k])){$('#form-error').textContent='Please answer every question.';return}$('#form-error').textContent='';const rows=[['Scene safety',a.sceneSafety],['Consciousness',a.consciousness],['Normal breathing',a.breathing],['Reported incident',a.cause],['Severe bleeding',a.bleeding]];const stamp=new Date().toLocaleString();$('#report-timestamp').textContent=stamp;$('#snapshot-list').replaceChildren();rows.forEach(([k,v])=>{const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=k;dd.textContent=labels[v]||v;$('#snapshot-list').append(dt,dd)});const guidance={ 'do-now':[a.sceneSafety!=='yes'?'Stay back from hazards.':'Follow emergency dispatcher instructions.'],avoid:['Do not delay emergency help to complete this app.'],monitor:['Report changes in responsiveness and breathing to the dispatcher.'],emergency:['Call 112 for urgent help.']};Object.entries(guidance).forEach(([k,items])=>{const el=$('#guidance-'+k);el.replaceChildren();items.forEach(t=>{const li=document.createElement('li');li.textContent=t;el.append(li)})});report='LifeLink — user-reported snapshot\n'+stamp+'\n'+rows.map(([k,v])=>k+': '+(labels[v]||v)).join('\n');show('report')};function maps(){const area=$('#area-input').value.trim(),q=coords?coords.join(','):area;if(!q){$('#location-status').textContent='Enter an area or request location first.';return}$('#maps-search').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent('hospitals near '+q);$('#maps-directions').href='https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent('hospitals near '+q);$('#map-links').hidden=false;return true}function locate(){if(!navigator.geolocation)return;$('#location-status').textContent='Requesting location…';navigator.geolocation.getCurrentPosition(p=>{coords=[p.coords.latitude,p.coords.longitude];$('#location-status').textContent='Location: '+coords.join(', ');maps()},()=>{$('#location-status').textContent='Location unavailable. Enter an area.'},{timeout:10000})}click('#get-location',locate);click('#refresh-location',locate);click('#hospital-search',()=>{if(maps())window.open($('#maps-search').href,'_blank','noopener')});async function share(t,copy=false){if(!t)return;try{if(!copy&&navigator.share)await navigator.share({text:t});else await navigator.clipboard.writeText(t);$('#help-action-status').textContent='Completed.'}catch{$('#help-action-status').textContent='Sharing unavailable.'}}click('#copy-report',()=>share(report,true));click('#share-report',()=>share(report));click('#share-location',()=>{if(coords)share('https://www.google.com/maps?q='+coords.join(','))});window.addEventListener('popstate',()=>show(new URL(location.href).searchParams.get('view')||'home',false));show(new URL(location.href).searchParams.get('view')||'home',false)})();
+
+</script>
+<script>
+/* LifeLink exhibition prototype. No diagnosis or live emergency dispatch. */
+(() => {
+'use strict';
+const $=s=>document.querySelector(s), panel=$('#voice-assessment'), q=$('#voice-question'), feedback=$('#voice-feedback'), options=$('#voice-options');
+let response='unsure';let facts={},busy=false,context=[],sessionId=0;let stage='incident', kind='', history=[], steps=[], index=0, active=false, mic=null, generation=0, audio=null, beat=null, automatic=false, incident='';
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+const log=(event)=>history.push({time:new Date().toISOString(),event});
+const stopMic=()=>{if(mic){const old=mic;mic=null;old.onend=null;old.onresult=null;old.onerror=null;try{old.abort()}catch{}}};
+function stopBeat(){clearInterval(beat);beat=null;if(audio){audio.close().catch(()=>{});audio=null;}}
+function stop(){active=false;automatic=false;generation++;stopMic();stopBeat();window.speechSynthesis?.cancel();}
+function listen(){if(!active||!SR||mic||beat)return;const r=new SR();mic=r;r.lang=document.querySelector('#training-language')?.value||'en-IN';r.onresult=e=>{if(mic!==r)return;const t=e.results[0][0].transcript;stopMic();handle(t);};r.onerror=()=>{if(mic!==r)return;automatic=false;feedback.textContent='Microphone unavailable. Type or choose an answer.';};r.onend=()=>{if(mic===r)mic=null;};try{r.start();feedback.textContent='Listening…';}catch{stopMic();automatic=false;feedback.textContent='Tap to speak again or type.';}}
+function speak(text){stopMic();const token=++generation;window.speechSynthesis?.cancel();if(!window.speechSynthesis||!window.SpeechSynthesisUtterance)return;const u=new SpeechSynthesisUtterance(text);u.lang='en-IN';const voices=speechSynthesis.getVoices();const chosen=voices.find(v=>v.name===voiceChoice.value)||voices.find(v=>v.lang==='en-IN'&&/natural|premium|enhanced/i.test(v.name))||voices.find(v=>v.lang==='en-IN')||voices.find(v=>v.lang.startsWith('en'));if(chosen)u.voice=chosen;u.rate=Number(speedChoice.value);u.pitch=1;u.onend=()=>{if(active&&automatic&&token===generation&&!beat)listen();};window.speechSynthesis.speak(u);}
+const voiceChoice=document.createElement('select'),speedChoice=document.createElement('select');voiceChoice.setAttribute('aria-label','Voice');speedChoice.setAttribute('aria-label','Speaking speed');function loadVoices(){const old=voiceChoice.value;voiceChoice.replaceChildren(new Option('Automatic English voice',''));for(const v of speechSynthesis.getVoices().filter(v=>v.lang.startsWith('en')))voiceChoice.add(new Option(v.name+' ('+v.lang+')',v.name));voiceChoice.value=old;}if(window.speechSynthesis){loadVoices();speechSynthesis.addEventListener('voiceschanged',loadVoices);}for(const [label,value] of [['Calm speed','0.9'],['Normal speed','1'],['Faster','1.1']])speedChoice.add(new Option(label,value));const voiceSettings=document.createElement('div');voiceSettings.append(voiceChoice,speedChoice);panel.append(voiceSettings);
+function button(label,fn){const b=document.createElement('button');b.type='button';b.className='answer-option';b.textContent=label;b.onclick=fn;options.append(b);}
+const chat=document.createElement('div');chat.style.cssText='max-height:220px;overflow:auto;margin:12px 0';q.before(chat);function show(text,choices=[]){q.textContent=text;const line=document.createElement('p');line.textContent=text;line.style.cssText='padding:10px;background:#233047;border-radius:10px;margin:6px 0';chat.append(line);chat.scrollTop=chat.scrollHeight;feedback.textContent='Simulation only • use a mannequin or role-play.';options.replaceChildren();const input=document.createElement('input');input.className='voice-details-input';input.placeholder='Type your response';input.setAttribute('aria-label','Your response');options.append(input);button('Send',()=>handle(input.value));input.onkeydown=e=>{if(e.key==='Enter')handle(input.value)};choices.forEach(c=>button(c,()=>handle(c)));speak(text);}
+function start(){chat.replaceChildren();sessionId++;busy=false;facts={};context=[];stop();active=true;stage='incident';kind='';history=[];steps=[];index=0;incident='';log('Simulation started');show('What is your emergency?',['Cardiac arrest','Severe bleeding','Seizure','Road accident','Choking','Burn','Stroke','Chest pain','Breathing difficulty','Electric shock','Poisoning','Other']);}
+function classify(t){if(/cardiac arrest|heart stopped|not breathing|collapsed|unconscious|passed out/.test(t))return 'collapse';if(/chok/.test(t))return 'choking';if(/burn|scald/.test(t))return 'burn';if(/stroke|face droop|slurred/.test(t))return 'stroke';if(/electric|electrocut/.test(t))return 'electric';if(/poison|overdose/.test(t))return 'poison';if(/bleed|blood/.test(t))return 'bleeding';if(/seizure|convulsion/.test(t))return 'seizure';if(/accident|crash|fall|injur/.test(t))return 'injury';if(/chest pain|heart attack/.test(t))return 'chest';if(/breath/.test(t))return 'breathing';return 'other';}
+const protocols={bleeding:['Use a clean cloth or dressing and apply firm direct pressure to the wound.','Maintain continuous pressure. Do not lift the dressing to check.','If an object is embedded, do not remove it; apply pressure around it.','Keep the person warm and monitor breathing.'],seizure:['Move nearby hard or sharp objects away.','Protect the head with something soft. Do not restrain movements or put anything in the mouth.','Time the seizure. Once movements stop, check breathing.','If breathing normally, place on their side if safe to move. Seek emergency help for a first seizure, repeated seizures, injury, breathing problems or a seizure lasting five minutes or more.'],burn:['Move away from the heat source if safe.','Cool the burn under cool running water for 20 minutes. Do not use ice, creams or toothpaste.','Remove nearby jewellery or loose clothing before swelling, but do not pull off anything stuck to skin.','Cover loosely with a clean non-fluffy dressing. Seek urgent care for serious burns.'],injury:['Keep the injured person still unless there is immediate danger.','Control visible bleeding with direct pressure, avoiding embedded objects.','Keep them warm. Do not give food or drink.','Monitor responsiveness and breathing.'],stroke:['Ask the person to smile, raise both arms and repeat a simple sentence.','Note when symptoms began or when they were last known well.','Call emergency services immediately. Do not give food, drink or medication.','Keep them comfortable and monitor breathing.'],chest:['Stop activity and help the person rest in a comfortable position.','Call emergency services for suspected heart attack. Do not let them drive.','Monitor responsiveness and breathing; prepare for CPR if they become unresponsive and stop breathing normally.'],breathing:['Help the person sit upright if comfortable.','Help them access their own prescribed rescue medication if appropriate.','Monitor breathing and responsiveness. Seek emergency help for severe or worsening difficulty.'],electric:['Do not touch the person until the electrical supply is safely isolated.','Once safe, check responsiveness and breathing.','Cover burns loosely with a clean dressing and seek medical assessment.'],poison:['Move away from the source only if safe.','Do not induce vomiting or give food or drink unless instructed by a poison specialist.','Keep the container or substance information for responders.','Monitor breathing and responsiveness.'],collapse:['If unresponsive but breathing normally, place on their side if safe to move.','Monitor breathing continuously and reassess if it changes.'],other:['Keep the person comfortable and monitor responsiveness and breathing.','Describe the symptoms to emergency services.']};
+function protocol(k,detail){if(k==='choking'){return detail==='yes'?guide(['Encourage the adult to keep coughing.','Watch for inability to speak, cough or breathe. If that occurs, report a condition change.']):detail==='no'?guide(['For a conscious choking adult, lean them forward and give up to five firm back blows between the shoulder blades.','If unsuccessful, give up to five abdominal thrusts. Use chest thrusts instead for pregnancy or when abdominal thrusts cannot be performed.','Alternate five back blows and five thrusts until the obstruction clears or the person becomes unresponsive. If unresponsive, reassess and start CPR if not breathing normally. Never perform a blind finger sweep.']):guide(['Check whether the adult can speak or cough effectively. If unsure, seek immediate emergency assistance.']);}return guide(protocols[k]||protocols.other);}
+function binary(t){if(/not sure|unsure|don.t know|cannot tell|can.t tell/.test(t))return 'unsure';if(/^(no|nope|not safe|unsafe|unconscious|not responding|not breathing|gasping)\b/.test(t))return 'no';if(/^(yes|yeah|yep|safe|awake|breathing normally)\b/.test(t))return 'yes';return null;}
+function guide(items){stage='guide';steps=items;index=0;next();}
+function next(){if(index>=steps.length){stage='monitor';show('Continue monitoring the person until simulated help arrives. Report any change in responsiveness or breathing.',['Condition changed','View timeline','Restart']);return;}log('Instruction displayed: '+steps[index]);show(steps[index],['Done','Repeat','Condition changed']);}
+function dispatch(){return 'Simulate asking a bystander to call 112 and follow the dispatcher. Do not place a real call during this demonstration.';}
+function localHandle(raw){if(!active||!raw.trim())return;stopMic();const t=raw.toLowerCase().trim().replace(/^(ஆம்|ஆமாம்|हाँ|हां)$/u,'yes').replace(/^(இல்லை|नहीं)$/u,'no').replace(/^(முடிந்தது|हो गया)$/u,'done').replace(/^(தெரியவில்லை|पता नहीं)$/u,'unsure');if(/^(repeat|say that again)$/.test(t)){speak(q.textContent);return;}if(t==='restart'){start();return;}if(t==='condition changed'){stopBeat();stage='response';log('Condition change reported');show('Is the person responding?',['Yes','No','Unsure']);return;}if(t==='view timeline'){timeline();return;}log('Bystander reported: '+raw.slice(0,240));if(stage==='incident'){incident=raw;kind=classify(t);stage='safe';show('Is the scene safe to approach?',['Yes','No','Unsure']);return;}if(stage==='safe'){const a=binary(t);if(!a)return show(q.textContent,['Yes','No','Unsure']);if(a!=='yes')return guide(['Stay back from the hazard.',dispatch()]);stage='response';show('Is the person responding?',['Yes','No','Unsure']);return;}if(stage==='response'){const a=binary(t);if(!a)return show(q.textContent,['Yes','No','Unsure']);response=a;stage='breathing';show('Is the person breathing normally? Gasping is not normal breathing.',['Yes','No','Unsure']);return;}if(stage==='breathing'){const a=binary(t);if(!a)return show(q.textContent,['Yes','No','Unsure']);if(a!=='yes'&&response==='no'){stage='cpr';show('Adult mannequin CPR: ask someone to call 112 and bring an AED. Place the heel of one hand in the centre of the chest, other hand on top. Keep arms straight. Push hard and fast, 5 to 6 centimetres deep, 100 to 120 times per minute. Let the chest fully recoil. Do not pause for confirmation. Use an AED as soon as available and follow its prompts.',['Start practice rhythm','View timeline','Condition changed']);return;}if(a!=='yes')return guide([dispatch(),'Report abnormal or uncertain breathing to the simulated dispatcher.']);if(kind==='choking'){stage='detail';return show('Can the adult speak or cough effectively?',['Yes','No','Unsure']);}return protocol(kind);}if(stage==='detail'){return protocol(kind,binary(t)||'unsure');}if(stage==='cpr'&&t==='start practice rhythm'){rhythm();return;}if(stage==='guide'&&/^(done|finished|completed|next|okay|ok)$/.test(t)){log('Step acknowledged by user');index++;next();return;}feedback.textContent='Please use a displayed choice or say Repeat.';}
+const detailQuestions={bleeding:'Is the bleeding severe or continuing?',seizure:'Are seizure movements still happening?',injury:'Is a head, neck or back injury suspected?',chest:'Is chest pain still present?',breathing:'Is breathing difficulty severe or worsening?',burn:'Is the heat source still a hazard?',choking:'Can the person speak or cough effectively?',stroke:'Is there sudden facial drooping, arm weakness or speech difficulty?'};
+const warnings={mouth:'Do not put objects in the mouth during a seizure.',pressure:'Do not repeatedly lift a bleeding dressing.',neck:'Avoid unnecessary movement of a potentially injured neck.',gasp:'Gasping is not normal breathing.'};
+function extract(raw,at){const t=raw.toLowerCase().trim(), f={};const k=classify(t);if(k!=='other')f.kind=k;const v=binary(t);if(v&&['safe','response','breathing','detail'].includes(at))f[at]=v;if(/gasp|not breathing|no breathing|stopped breathing/.test(t))f.breathing='no';else if(/breathing normally|normal breathing/.test(t))f.breathing='yes';if(/unconscious|unresponsive|not responding|does not respond|isn't responding/.test(t))f.response='no';if(/scene is safe|area is safe/.test(t))f.safe='yes';if(/scene is unsafe|traffic hazard|live wire/.test(t))f.safe='no';return f;}
+function advance(){kind=facts.kind||'other';if(facts.safe!=='yes'){stage='safe';return show(facts.safe==='no'?'Stay away from the hazard. Is it now safe to approach?':'Is the scene safe to approach?',['Yes','No','Unsure']);}if(!facts.response||facts.response==='unsure'){stage='response';return show('Is the person responding when you speak to them or tap their shoulders?',['Yes','No','Unsure']);}response=facts.response;if(!facts.breathing||facts.breathing==='unsure'){stage='breathing';return show('Is the person breathing normally? Gasping is not normal breathing.',['Yes','No','Unsure']);}if(response==='no'&&facts.breathing==='no'){stage='cpr';return show('Gasping is not normal breathing. For adult mannequin practice, ask someone to simulate calling 112 and bringing an AED. Start chest compressions immediately. Place the heel of one hand in the centre of the chest, other hand on top. Keep arms straight. Push 5 to 6 centimetres deep, 100 to 120 times per minute, allowing full recoil. Follow AED prompts.',['Start practice rhythm','Repeat','Condition changed']);}if(response==='no'&&facts.breathing==='yes')return guide(['Monitor breathing continuously. If there is no suspected spinal injury, place the person on their side in the recovery position.','Keep checking breathing until help arrives.']);if(kind==='choking'&&!facts.detail){stage='detail';return show('Can the adult speak or cough effectively?',['Yes','No','Unsure']);}if(kind==='other'){stage='incident';return show('Describe the main injury or symptom so I can select the appropriate practice guidance.');}return protocol(kind,facts.detail);}
+async function handle(raw){if(!active||busy||!raw.trim())return;const t=raw.trim().toLowerCase();const msg=document.createElement('p');msg.textContent='You: '+raw;msg.style.cssText='text-align:right;padding:8px';chat.append(msg);chat.scrollTop=chat.scrollHeight;if(t==='condition changed'){stopBeat();delete facts.response;delete facts.breathing;delete facts.detail;return advance();}if(/^(repeat|restart|view timeline|start practice rhythm|done|next|stop practice)$/.test(t))return localHandle(raw);if(['guide','cpr','rhythm','finish'].includes(stage))return localHandle(raw);const at=stage, local=extract(raw,at);if(at==='incident'){incident=raw;if(!facts.kind)facts.kind='other';}const endpoint=sessionStorage.getItem('llEndpoint'),token=sessionStorage.getItem('llToken');let remote={};if(endpoint&&token){busy=true;const sid=sessionId;try{const r=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+token},body:JSON.stringify({utterance:raw.slice(0,600),question:q.textContent,history:context.slice(-8)}),signal:AbortSignal.timeout(4000)});if(r.ok){const j=await r.json();remote=j.observations||{};}}catch{}finally{if(sid===sessionId)busy=false;}if(sid!==sessionId||!active)return;}context.push(raw.slice(0,600));for(const k of ['kind','safe','response','breathing','detail'])if(remote[k]&&remote[k]!=='unsure'&&remote[k]!=='other'&&!facts[k])facts[k]=remote[k];Object.assign(facts,local);log('Bystander reported: '+raw.slice(0,240));advance();}
+const settings=document.createElement('button');settings.type='button';settings.className='answer-option';settings.textContent='Connect AI backend';settings.onclick=()=>{const url=prompt('Your HTTPS Cloudflare Worker URL',sessionStorage.getItem('llEndpoint')||'https://lifelink-ai.tashwintashwin854.workers.dev');if(!url)return;try{const u=new URL(url);if(u.protocol!=='https:'||!u.hostname.endsWith('.workers.dev'))throw Error();const token=prompt('Private exhibition access code');if(!token)return;sessionStorage.setItem('llEndpoint',u.href);sessionStorage.setItem('llToken',token);feedback.textContent='AI connection configured; send a fictional response to test.';}catch{feedback.textContent='Enter a valid HTTPS workers.dev URL.';}};panel.append(settings);
+function rhythm(){stopBeat();automatic=false;stopMic();window.speechSynthesis?.cancel();stage='rhythm';q.textContent='Adult mannequin practice • 110 beats/minute';feedback.textContent='Practice rhythm only. It does not measure compression quality.';options.replaceChildren();button('Stop practice',()=>{stopBeat();stage='finish';log('Practice rhythm stopped');show('Practice ended.',['View timeline','Restart']);});button('Condition changed',()=>handle('condition changed'));const AC=window.AudioContext||window.webkitAudioContext;if(!AC){feedback.textContent='Audio not supported.';return;}audio=new AC();audio.resume().catch(()=>{});const tick=()=>{if(!audio)return;const o=audio.createOscillator(),g=audio.createGain();o.frequency.value=800;g.gain.value=.12;o.connect(g);g.connect(audio.destination);o.start();o.stop(audio.currentTime+.055);};tick();beat=setInterval(tick,60000/110);log('Practice rhythm started');}
+function timeline(){stopBeat();stopMic();automatic=false;generation++;window.speechSynthesis?.cancel();q.textContent='Simulation Emergency Snapshot';feedback.textContent='User-reported actions only. No diagnosis or verified observations.';options.replaceChildren();const pre=document.createElement('pre');pre.style.cssText='white-space:pre-wrap;overflow-wrap:anywhere;width:100%';pre.textContent=history.map(x=>`${x.time} — ${x.event}`).join('\n');options.append(pre);button('Copy timeline',()=>navigator.clipboard?.writeText(pre.textContent).then(()=>feedback.textContent='Copied.',()=>feedback.textContent='Select the text to copy.'));button('Restart',start);}
+// Capture existing controls before the original script's click handlers.
+for(const id of ['start-voice','switch-to-voice'])$( '#'+id)?.addEventListener('click',()=>setTimeout(start,0));
+$('#listen-button').addEventListener('click',e=>{if(!active)return;e.stopImmediatePropagation();automatic=true;listen();},true);
+$('#repeat-button').addEventListener('click',e=>{if(!active)return;e.stopImmediatePropagation();speak(q.textContent);},true);
+new MutationObserver(()=>{if(panel.hidden&&active)stop();}).observe(panel,{attributes:true,attributeFilter:['hidden']});
+window.addEventListener('pagehide',stop);
+if(new URL(location.href).searchParams.get('view')==='voice')start();
+})();
+
+</script>
+<script>
+(()=>{'use strict';const $=s=>document.querySelector(s),panel=$('#voice-assessment'),q=$('#voice-question'),opts=$('#voice-options');let started=0,first=0,acks=0,events=[],session=false;const originalTitle=document.title;const tools=document.createElement('div');tools.className='training-tools';tools.innerHTML='<p><strong>Exhibition simulation only</strong> · No real emergency calls or location sharing during practice.</p><label>Voice language <select id="training-language"><option value="en-IN">English</option><option value="ta-IN">தமிழ்</option><option value="hi-IN">हिन्दी</option></select></label><p id="training-language-note">English guidance; Tamil and Hindi input for common answers.</p><button type="button" class="answer-option" id="training-export">Export practice report</button><button type="button" class="answer-option" id="training-metrics">Practice metrics</button><button type="button" class="answer-option" id="training-roles">Bystander roles</button><p id="training-status" role="status"></p>';panel.append(tools);const status=$('#training-status');const record=(event)=>events.push({time:new Date().toISOString(),event});function reset(){started=Date.now();first=0;acks=0;events=[];session=true;record('Practice opened');}function report(){return ['LifeLink exhibition simulation — not a clinical record',`Elapsed seconds: ${Math.round((Date.now()-started)/1000)}`,`First response seconds: ${first?Math.round((first-started)/1000):'Not recorded'}`,`Acknowledgement commands: ${acks} (not verified actions)`,...events.map(e=>e.time+' '+e.event)].join('\n');}$('#training-export').onclick=()=>{const url=URL.createObjectURL(new Blob([report()],{type:'text/plain'}));const a=document.createElement('a');a.href=url;a.download='lifelink-practice.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};$('#training-metrics').onclick=()=>status.textContent=report().split('\n').slice(1,4).join(' · ');$('#training-roles').onclick=()=>status.textContent='Practice roles: one person simulates calling 112, another locates a training AED, another stays with the mannequin. Do not place a real call.';new MutationObserver(()=>{if(panel.hidden){session=false;return}if(!session)reset();record('Displayed: '+q.textContent)}).observe(q,{childList:true,subtree:true});document.addEventListener('click',e=>{if(panel.hidden)return;const a=e.target.closest('a');if(a){e.preventDefault();e.stopImmediatePropagation();status.textContent='External actions are disabled during practice.';return}const b=e.target.closest('button');if(b&&opts.contains(b)){if(!first)first=Date.now();if(/^(done|next)$/i.test(b.textContent))acks++;record('Selected: '+b.textContent)}},true);if(!new URL(location.href).searchParams.has('view'))$('#start-voice').click();})();
+
+</script>
+<script>
+(()=>{const b=document.querySelector('#directory-search'),out=document.querySelector('#directory-results');const link=(label,url)=>{const a=document.createElement('a');a.className='secondary-button';a.textContent=label;a.href=url;if(url.startsWith('https:')){a.target='_blank';a.rel='noopener noreferrer';}return a;};b.onclick=()=>{if(!confirm('Share your current location with the OpenStreetMap directory service to find nearby hospitals?'))return;out.textContent='Requesting location…';navigator.geolocation.getCurrentPosition(async p=>{out.textContent='Searching hospital directory…';const {latitude:lat,longitude:lon}=p.coords;try{const query=`[out:json][timeout:20];nwr[amenity=hospital](around:10000,${lat},${lon});out center 80;`;const r=await fetch('https://overpass-api.de/api/interpreter',{method:'POST',body:new URLSearchParams({data:query}),signal:AbortSignal.timeout(25000)});if(!r.ok)throw Error();const j=await r.json();const rows=j.elements.filter(e=>e.tags?.name).map(e=>({...e,y:e.lat??e.center?.lat,x:e.lon??e.center?.lon})).filter(e=>Number.isFinite(e.y)&&Number.isFinite(e.x)).map(e=>({...e,d:Math.hypot((e.y-lat)*111,(e.x-lon)*111*Math.cos(lat*Math.PI/180))})).sort((a,b)=>a.d-b.d);out.replaceChildren();const note=document.createElement('p');note.textContent='Source: OpenStreetMap contributors. Listings and phone numbers are community-maintained, not independently verified. Distances are approximate straight-line distances. Emergency capability is not confirmed.';out.append(note);for(const e of rows.slice(0,12)){const card=document.createElement('div');card.style.cssText='padding:12px;border:1px solid #999;border-radius:12px;margin:8px 0';const h=document.createElement('strong');h.textContent=e.tags.name+' · '+e.d.toFixed(1)+' km';card.append(h);const phone=e.tags['contact:phone']||e.tags.phone;const text=document.createElement('p');text.textContent=phone?'Published phone: '+phone:'Phone not listed — check hospital listing.';card.append(text);if(phone){const number=phone.split(';')[0].replace(/[^+0-9]/g,'');if(number.length>=7)card.append(link('Call listed number','tel:'+number));}card.append(link('Directions','https://www.google.com/maps/dir/?api=1&destination='+e.y+','+e.x),link('Source listing','https://www.openstreetmap.org/'+e.type+'/'+e.id));out.append(card);}if(!rows.length)out.append('No named hospitals returned. Use Google Maps.');}catch{out.textContent='Directory unavailable. Use Google Maps hospital search or call 112 in an actual emergency.';}},()=>out.textContent='Location unavailable. Use the area search above.',{timeout:12000});};const help=document.createElement('button');help.className='secondary-button';help.textContent='Seek Help / Nearby Hospitals';help.onclick=()=>document.querySelector('#seek-help-from-report').click();document.querySelector('#voice-assessment').append(help);})();
+</script></body>
+</html>
